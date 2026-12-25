@@ -1,0 +1,25 @@
+schema: 1
+
+package: "@unabandoned/mdx-react"
+
+upstream:
+  repo: mdx-js/mdx
+  reason: "@mdx-js/react has had no release since 3.1.1 in August 2025"
+
+summary: >-
+  A React context that hands components to compiled MDX content.
+
+why-forked: >-
+  Docusaurus 3 depends on @mdx-js/react, which brings the @types/mdx package along at
+  runtime for a single type. The fork declares that type itself, so it has no
+  dependencies. It holds only the React package: the MDX compiler is still released
+  upstream and is not forked.
+
+used-by:
+  - consumer: TheTechNetwork/obico-server
+    purpose: >-
+      the documentation website, directly and through @docusaurus/mdx-loader
+
+status: active
+
+tags: [mdx, react, docusaurus]

@@ -1,10 +1,6 @@
+node_modules
 .DS_Store
-coverage/
-node_modules/
-*.d.cts
-*.d.ts
-*.map
-*.tsbuildinfo
-/public/
-!/packages/mdx/lib/types.d.ts
-!/website/types.d.ts
+*.log
+*.tgz
+package-lock.json
+.idea/
