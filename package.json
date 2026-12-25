@@ -1,6 +1,6 @@
 {
   "name": "@unabandoned/mdx-react",
-  "version": "3.1.1",
+  "version": "4.0.0",
   "description": "React context for MDX",
   "homepage": "https://github.com/unabandoned/mdx#readme",
   "repository": {
