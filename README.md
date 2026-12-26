@@ -15,7 +15,7 @@
 > - It needs React 16.8 and Node 22.12 or later.
 >
 > This repository holds only the React package. For the MDX compiler and its integrations, use
-> [`mdx-js/mdx`](https://github.com/mdx-js/mdx), which is still released.
+> [`mdx-js/mdx`](https://github.com/mdx-js/mdx).
 >
 > Report problems with the fork [here](https://github.com/unabandoned/mdx/issues), not upstream.
 
